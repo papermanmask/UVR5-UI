@@ -62,6 +62,9 @@ if __name__ == "__main__":
     )   
     args = parser.parse_args()
 
+    if not args.share:
+        args.share = True
+
 #=========================#
 #     Roformer Models     #
 #=========================#
