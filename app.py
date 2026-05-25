@@ -1196,7 +1196,7 @@ with gr.Blocks(theme = loadThemes.load_json() or "NoCrypt/miku", title = "🎵 U
     gr.Markdown(i18n("Try UVR5 UI on Hugging Face with A100 [here](https://huggingface.co/spaces/TheStinger/UVR5_UI)"))
     all_configurable_inputs = []
     with gr.Tabs():
-        with gr.TabItem("BS/Mel Roformer"):
+        with gr.TabItem(i18n("BS/Mel Roformer")):
             with gr.Row():
                 roformer_model = gr.Dropdown(
                     label = i18n("Select the model"),
@@ -1415,7 +1415,7 @@ with gr.Blocks(theme = loadThemes.load_json() or "NoCrypt/miku", title = "🎵 U
 
             roformer_button.click(roformer_separator, [roformer_audio, roformer_model, roformer_output_format, roformer_segment_size, roformer_override_segment_size, roformer_overlap, roformer_batch_size, roformer_normalization_threshold, roformer_amplification_threshold, roformer_single_stem], [roformer_stem1, roformer_stem2, roformer_stem3, roformer_stem4, roformer_stem5, roformer_stem6])
 
-        with gr.TabItem("MDX23C"):
+        with gr.TabItem(i18n("MDX23C")):
             with gr.Row():
                 mdx23c_model = gr.Dropdown(
                     label = i18n("Select the model"),
@@ -1634,7 +1634,7 @@ with gr.Blocks(theme = loadThemes.load_json() or "NoCrypt/miku", title = "🎵 U
 
             mdx23c_button.click(mdxc_separator, [mdx23c_audio, mdx23c_model, mdx23c_output_format, mdx23c_segment_size, mdx23c_override_segment_size, mdx23c_overlap, mdx23c_batch_size, mdx23c_normalization_threshold, mdx23c_amplification_threshold, mdx23c_single_stem], [mdx23c_stem1, mdx23c_stem2, mdx23c_stem3, mdx23c_stem4, mdx23c_stem5, mdx23c_stem6])
                 
-        with gr.TabItem("MDX-NET"):
+        with gr.TabItem(i18n("MDX-NET")):
             with gr.Row():
                 mdxnet_model = gr.Dropdown(
                     label = i18n("Select the model"),
@@ -1833,7 +1833,7 @@ with gr.Blocks(theme = loadThemes.load_json() or "NoCrypt/miku", title = "🎵 U
 
             mdxnet_button.click(mdxnet_separator, [mdxnet_audio, mdxnet_model, mdxnet_output_format, mdxnet_hop_length, mdxnet_segment_size, mdxnet_denoise, mdxnet_overlap, mdxnet_batch_size, mdxnet_normalization_threshold, mdxnet_amplification_threshold, mdxnet_single_stem], [mdxnet_stem1, mdxnet_stem2])
 
-        with gr.TabItem("VR ARCH"):
+        with gr.TabItem(i18n("VR Arch")):
             with gr.Row():
                 vrarch_model = gr.Dropdown(
                     label = i18n("Select the model"),
@@ -2050,7 +2050,7 @@ with gr.Blocks(theme = loadThemes.load_json() or "NoCrypt/miku", title = "🎵 U
 
             vrarch_button.click(vrarch_separator, [vrarch_audio, vrarch_model, vrarch_output_format, vrarch_window_size, vrarch_agression, vrarch_tta, vrarch_post_process, vrarch_post_process_threshold, vrarch_high_end_process, vrarch_batch_size, vrarch_normalization_threshold, vrarch_amplification_threshold, vrarch_single_stem], [vrarch_stem1, vrarch_stem2])
 
-        with gr.TabItem("Demucs"):
+        with gr.TabItem(i18n("Demucs")):
             with gr.Row():
                 demucs_model = gr.Dropdown(
                     label = i18n("Select the model"),
